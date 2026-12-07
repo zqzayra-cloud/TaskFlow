@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow | Simple Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-mark">✓</span><span>TaskFlow</span></div>
+      <span class="date" id="today"></span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">YOUR PERSONAL WORKSPACE</p>
+      <h1>Make today<br><span>count.</span></h1>
+      <p class="subtitle">A little progress each day adds up to big results.</p>
+    </section>
+
+    <section class="task-panel" aria-label="Task manager">
+      <form id="task-form" class="task-form">
+        <input id="task-input" type="text" placeholder="What needs to get done?" maxlength="100" aria-label="New task" required>
+        <button type="submit">Add task <span>＋</span></button>
+      </form>
+
+      <div class="toolbar">
+        <div>
+          <h2>Your tasks</h2>
+          <p id="task-count">0 tasks remaining</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="active">To do</button>
+          <button class="filter" data-filter="completed">Done</button>
+        </div>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state">No tasks here yet. Add one above to get started.</p>
+      <footer class="panel-footer">
+        <span id="progress-text">0% completed</span>
+        <button id="clear-completed" class="clear-btn" type="button">Clear completed</button>
+      </footer>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+    </section>
+
+    <p class="note">Your tasks are saved in this browser automatically.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
